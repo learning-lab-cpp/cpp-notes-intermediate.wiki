@@ -27,4 +27,6 @@ cout << num << endl;
 What is being demonstrated here is that we are using the dereference operator to change the underlying value of `num`, indirectly. The two last `cout` lines demonstrate that the value of `num` and `*pNum` are precisely the same value.  
 
 _Tip:_  
-left side asterisk * (Pointer) = right side asterisk * (Dereference operator)
+left side asterisk * (Pointer) = right side asterisk * (Dereference operator)  
+
+[Code](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/tree/master/src/Pointers)
