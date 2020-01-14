@@ -31,6 +31,8 @@ cout << "refNum contains " << refNum << endl;
 cout << "refNum is located at " << &refNum << " and num is located at " << &num << endl;
 ```
 
+[Code](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/tree/master/src/ReferenceTypes)  
+
 This code produces the following output.
 
 ```
@@ -110,6 +112,8 @@ int main()
 }
 ```
 
+[Code](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/tree/master/src/ReferenceTypes/PassByValue)  
+
 In this sample code, we declare our function prototype in passByValue.h and define it in passByValue.cpp. Inside main(), we declare and assign the variable `num`. We output a line indicating which function we are in (`main()`) and then what the value of `num` is (3).  
 
 Next we call the `passByValue(int num1)` function and pass `num` as the argument to the `num1` parameter. We print a line indicating that we are inside the `passByValue()` function and then output the value of `num1` to show that indeed has the same value as `num` (3).  
@@ -182,6 +186,7 @@ int main()
     return 0;
 }
 ```
+[Code](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/tree/master/src/ReferenceTypes/PassByReference)  
 
 This produces the following output:
 
