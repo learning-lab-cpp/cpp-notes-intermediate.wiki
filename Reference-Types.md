@@ -98,7 +98,7 @@ int main()
     cout << "Value of num1 is " << num1 << endl; // 3
 
     // modify num1, won't impact num
-    num1++;                                      // 4
+    num1++;
 
     cout << "num1 is now " << num1 << endl;      // 4
 }
@@ -111,5 +111,90 @@ int main()
 ```
 
 In this sample code, we declare our function prototype in passByValue.h and define it in passByValue.cpp. Inside main(), we declare and assign the variable `num`. We output a line indicating which function we are in (`main()`) and then what the value of `num` is (3).  
+
+Next we call the `passByValue(int num1)` function and pass `num` as the argument to the `num1` parameter. We print a line indicating that we are inside the `passByValue()` function and then output the value of `num1` to show that indeed has the same value as `num` (3).  
+
+Inside `passByValue`, we increment `num1` and output its new value, which in this case is 4.  
+
+Once `passByValue()` is finished executing, control returns back to `main()` where we indicate we are back inside the main function and we output the value for `num`, which is still 3, not 4.  
+
+The pass by value behavior shows that we only passed in a copy of the value that is held in `num` and not a reference to `num` itself. Therefore any changes inside the `passByValue()` function only impact the local variable `num1` and not the original variable `num`.
+
+## Pass by reference
+If we wanted to modify `num` inside our `passByValue` function, we would need to pass in a reference, not a value. The following code sample changes the function name, only to make it logical what the function is doing, and the way the parameter is passed in.  
+
+passByRef.h
+
+```h
+void passByRef(int &num1);
+```
+
+passByRef.cpp
+
+```cpp
+#include <iostream>
+#include "passByRef.h"
+
+using namespace std;
+
+void passByRef(int &num1)
+{
+    cout << "In passByRef()" << endl;
+    cout << "Value of num1 is " << num1 << endl;
+
+    // modify num1 which will now change num
+    num1++;
+
+    cout << "num1 is now " << num1 << endl;
+}
+```
+
+main.cpp
+
+```cpp
+#include <iostream>
+#include "passByRef.h"
+
+using namespace std;
+
+int main()
+{
+    int num = 3;
+    cout << "In main()" << endl;
+    cout << "Value of num is " << num << endl; // 3
+
+    passByRef(num);
+/*
+    void passByRef(int num1)
+{
+    cout << "In passByRef()" << endl;
+    cout << "Value of num1 is " << num1 << endl; // 3
+
+    // modify num1 which will now change num
+    num1++;
+
+    cout << "num1 is now " << num1 << endl;      // 4
+}
+*/
+
+    cout << "Back in main and the value of num is  " << num << endl; // 4
+
+    return 0;
+}
+```
+
+This produces the following output:
+
+```
+In main()
+Value of num is 3
+In passByRef()
+Value of num1 is 3
+num1 is now 4
+Back in main and the value of num is  4
+Press any key to continue . . .
+```
+
+Because we passed `num` as a reference, C++ was able to access the contents of `num` directly in memory rather than a copy of the value held by `num` as in the `passByValue()` example.
 
 
