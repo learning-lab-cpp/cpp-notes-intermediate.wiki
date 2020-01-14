@@ -30,3 +30,86 @@ cout << "num contains " << num << endl;
 cout << "refNum contains " << refNum << endl;
 cout << "refNum is located at " << &refNum << " and num is located at " << &num << endl;
 ```
+
+This code produces the following output.
+
+```
+num contains 3
+refNum contains 3
+num contains 4
+refNum contains 4
+refNum is located at 0018FE14 and num is located at 0018FE14
+Press any key to continue . . .
+```
+
+Lines 1 and 2 are now familiar to you as we created and assign `num` and a reference `refNum`. The first two `cout` lines output the value of `num` and `refNum` and you can see that both contain the value 3. On line 5 we increment `refNum`, which will also increment `num` due to `refNum` being an alias for `num`.  
+
+The remaining lines show us that `num` was indeed incremented to 4 as was `refNum`. The last line outputs the memory address of `num` and `refNum` to show that they both point to the same memory location.  As a result, any changes made to `refNum` affect `num`.  
+
+## Pass by value
+
+References are commonly used with parameters to functions. The default mechanism used by C++ when calling a function, is to pass arguments into the parameters of that function, by value. This means that only the value is passed. This has one effect in a program as we see here.  
+
+passByValue.h
+
+```h
+void passByValue(int);
+```
+
+passByValue.cpp
+
+```cpp
+#include <iostream>
+#include "passByValue.h"
+
+using namespace std;
+
+void passByValue(int num1)
+{
+    cout << "In passByValue()" << endl;
+    cout << "Value of num1 is " << num1 << endl;
+
+    // modify num1, won't impact num
+    num1++;
+
+    cout << "num1 is now " << num1 << endl;
+}
+```
+
+main.cpp
+
+```cpp
+#include <iostream>
+#include "passByValue.h"
+
+using namespace std;
+
+int main()
+{
+    int num = 3;
+    cout << "In main()" << endl;
+    cout << "Value of num is " << num << endl; // 3
+
+    passByValue(num);
+/*
+    void passByValue(int num1)
+{
+    cout << "In passByValue()" << endl;
+    cout << "Value of num1 is " << num1 << endl; // 3
+
+    // modify num1, won't impact num
+    num1++;                                      // 4
+
+    cout << "num1 is now " << num1 << endl;      // 4
+}
+*/
+
+    cout << "Back in main and the value of num is  " << num << endl; // 3
+
+    return 0;
+}
+```
+
+In this sample code, we declare our function prototype in passByValue.h and define it in passByValue.cpp. Inside main(), we declare and assign the variable `num`. We output a line indicating which function we are in (`main()`) and then what the value of `num` is (3).  
+
+
