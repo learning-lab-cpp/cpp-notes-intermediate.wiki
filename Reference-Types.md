@@ -130,7 +130,7 @@ If we wanted to modify `num` inside our `passByValue` function, we would need to
 passByRef.h
 
 ```h
-void passByRef(int &num1);
+void passByRef(int &);
 ```
 
 passByRef.cpp
