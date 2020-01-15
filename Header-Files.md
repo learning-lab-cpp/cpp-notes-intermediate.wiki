@@ -42,3 +42,43 @@ After `public:` we declare our function for generating the power of a base raise
 Note that the function contains no implementation details however.  We simply indicate the data types of the parameters that we expect to use with this function.  As a matter of fact, we don't even have to use parameter names in this declaration at all, simply using static int `Math::pow(int, int);` is sufficient as we only need to indicate the data types that are expected by the function.  
 
 The last key piece to note about this declaration of the Math class is that we end it with a semicolon after the closing curly brace.
+
+## Implementation Files
+
+Let's now look at the implementation file, the one with the .cpp extension and the file that contains the actual functionality.  
+
+Math.cpp
+
+```cpp
+ #include "Math.h"
+
+int Math::pow(int base, int exp)
+{
+    int result = 1;
+
+    for (int i = 0; i < exp; i++)
+    {
+        result = result * base;
+    }
+
+    return result;
+}
+```
+
+main.cpp
+
+```cpp
+#include "Math.h"
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int result = Math::pow(2, 10);
+    
+    cout << result << endl;
+
+    return 0;
+}
+```
