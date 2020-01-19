@@ -14,3 +14,5 @@
 [Introducing Memory Management](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introducing-Memory-Management)  
 [Dynamic Memory Allocation](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Dynamic-Memory-Allocation)  
 [Dynamic Memory Allocation with Classes](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Dynamic-Memory-Allocation-with-Classes)
+
+## Splitting Classes
