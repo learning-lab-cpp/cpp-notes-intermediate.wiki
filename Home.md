@@ -16,3 +16,5 @@
 [Dynamic Memory Allocation with Classes](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Dynamic-Memory-Allocation-with-Classes)
 
 ## Splitting Classes
+[Introduction to Splitting Class Files](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introduction-to-Splitting-Class-Files)  
+[Header and Implementation Files](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Header-and-Implementation-Files)  
