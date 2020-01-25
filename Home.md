@@ -20,7 +20,8 @@
 [Header and Implementation Files](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Header-and-Implementation-Files)
 
 ## Constructors and Destructors
-[
-Class Constructors](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Constructors-and-Desctructors#class-constructors)  
+[Class Constructors](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Constructors-and-Desctructors#class-constructors)  
 [Class Destructors](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Constructors-and-Desctructors#class-destructors)  
 [Dynamic Memory Allocation and Classes](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Constructors-and-Desctructors#dynamic-memory-allocation-and-classes)
+
+## Scope in Classes
