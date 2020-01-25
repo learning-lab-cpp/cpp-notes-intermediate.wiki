@@ -1,4 +1,4 @@
-# CPP Handbook with Code Samples
+# Lecture Notes, C++, Code Samples
 
 ## Pointers
 [Introducing Pointers](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introducing-Pointers)  
