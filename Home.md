@@ -25,3 +25,4 @@
 [Dynamic Memory Allocation and Classes](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Constructors-and-Desctructors#dynamic-memory-allocation-and-classes)
 
 ## Scope in Classes
+[Class Scope](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Class-Scope)
