@@ -26,4 +26,5 @@
 
 ## Scope in Classes
 [Class Scope](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Class-Scope)  
-[Encapsulation](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Encapsulation)
+[Encapsulation](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Encapsulation)  
+[Namespaces](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Namespaces)
