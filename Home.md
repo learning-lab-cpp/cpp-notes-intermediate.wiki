@@ -30,4 +30,16 @@
 [Namespaces](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Namespaces)
 
 ## Inheritance
-[Inheritance Refresher]()
+[Inheritance Refresher]()  
+[Types of Inheritance](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Types-of-Inheritance-in-C--)  
+
+
+## Encapsulation and Protected access
+[The Protected Keyword](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/The-Protected-Keyword)  
+[Friend Functions](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Friend-Functions)  
+[Friend Classes](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Friend-Classes)  
+
+## Virtual Functions
+[Introducing Virtual Functions](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introducing-Virtual-Functions)  
+[Overriding Virtual Functions](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Overriding-Virtual-Functions)  
+
