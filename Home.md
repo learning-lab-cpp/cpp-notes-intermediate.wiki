@@ -46,3 +46,28 @@
 [Overriding Virtual Functions](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Overriding-Virtual-Functions)  
 [Invoking Virtual Functions](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Invoking-Virtual-Functions)
 
+## Streams and Files
+### Stream I/O
+[Introduction to Streams](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introduction-to-Streams)  
+[A Closer Look at istream and ostream](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/A-Closer-Look-at-istream-and-ostream)  
+[Inputting and Outputting Strings](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Inputting-and-Outputting-Strings)  
+[Extending Streams to Support Custom Classes](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Extending-Streams-to-Support-Custom-Classes)  
+[Manipulators](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Manipulators)  
+[Setting Field Width](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Setting-Field-Width)  
+[Output Formatting](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Output-Formatting)
+
+### Processing Files
+[Introduction to File Streams](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introduction-to-File-Streams)  
+[File Open Modes](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/File-Open-Modes)  
+[Reading and Writing Text Data](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Reading-and-Writing-Text-Data)  
+[Reading and Writing Formatted Text Data](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Reading-and-Writing-Formatted-Text-Data)  
+[Reading and Writing Binary Data](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Reading-and-Writing-Binary-Data)  
+[Getting and Setting the Position in a Stream](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Getting-and-Setting-the-Position-in-a-Stream)  
+
+### String Streams
+[Introduction to String Streams](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introduction-to-String-Streams)  
+[Setting and Getting the Content of a String Stream](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Setting-and-Getting-the-Content-of-a-String-Stream)  
+[Creating a String Stream from an Existing String](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Creating-a-String-Stream-from-an-Existing-String)  
+[Write Only and Read Only String Streams](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Write-Only-and-Read-Only-String-Streams)  
+[Working with Wide Characters](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Working-with-Wide-Characters)  
+[Additional String Stream Operations](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Additional-String-Stream-Operations)
