@@ -18,8 +18,6 @@
 ## Splitting Classes
 [Introduction to Splitting Class Files](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introduction-to-Splitting-Class-Files)  
 [Header and Implementation Files](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Header-and-Implementation-Files)  
-[Virtual Destructors](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Virtual-Destructors)  
-[The Principle of Substitutability](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/The-Principle-of-Substitutability)
 
 ## Constructors and Destructors
 [Class Constructors](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Constructors-and-Desctructors#class-constructors)  
