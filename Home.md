@@ -30,8 +30,8 @@
 [Namespaces](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Namespaces)
 
 ## Inheritance
-[Inheritance Refresher]()  
-[Types of Inheritance](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Types-of-Inheritance-in-C--)  
+[Inheritance](https://github.com/learning-lab-cpp/cpp-notes-intermediate/wiki/Inheritance)  
+[Types of Inheritance](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Types-of-Inheritance)  
 
 ## Encapsulation and Protected access
 [The Protected Keyword](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/The-Protected-Keyword)  
