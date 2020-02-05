@@ -1,5 +1,6 @@
-# Lecture Notes, C++, Code Samples
+# CPP Notes with Code Samples
 
+## Memory Introduction
 ### Pointers
 [Introducing Pointers](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introducing-Pointers)  
 [The Dereference Operator](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/The-Dereference-Operator)  
@@ -15,6 +16,7 @@
 [Dynamic Memory Allocation](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Dynamic-Memory-Allocation)  
 [Dynamic Memory Allocation with Classes](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Dynamic-Memory-Allocation-with-Classes)
 
+## OOP
 ### Splitting Classes
 [Introduction to Splitting Class Files](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introduction-to-Splitting-Class-Files)  
 [Header and Implementation Files](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Header-and-Implementation-Files)  
@@ -45,7 +47,7 @@
 [Invoking Virtual Functions](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Invoking-Virtual-Functions)  
 [The Principle of Substitutability](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/The-Principle-of-Substitutability)
 
-### Streams and Files
+## Streams and Files
 ### Stream I/O
 [Introduction to Streams](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introduction-to-Streams)  
 [A Closer Look at istream and ostream](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/A-Closer-Look-at-istream-and-ostream)  
