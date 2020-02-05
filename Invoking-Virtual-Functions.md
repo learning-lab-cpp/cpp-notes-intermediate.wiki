@@ -10,7 +10,7 @@ Person * p = new Student;
 
 // Call the virtual display() function. This will call the Student display() function, 
 // because that's the type of object p points to at run time.
-p->display();
+p -> display();
 ```    
 
 The same effect happens when you use references:
