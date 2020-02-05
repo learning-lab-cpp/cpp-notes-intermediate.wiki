@@ -6,20 +6,23 @@ When you use inheritance, you often find that the derived classes need to implem
 
 To define overridable member functions properly in C++, you must prefix the function with the virtual keyword in the base class definition: 
 
-    class Person
-    {
-    private:
-        std::string name;
-        int age;
+```h
+class Person
+{
+private:
+    std::string name;
+    int age;
 
-    public:
-        virtual void display() const;        // Overrideable function.
-        ...
-    };
+public:
+    virtual void display() const;        // Overrideable function.
+};
+```
 
 Note that you don't use the virtual keyword when you implement the function in the source file:
 
-    void Person::display() const
-    {
-        std::cout << name << ", " << age << std::endl;
-    }
+```cpp
+void Person::display() const
+{
+    std::cout << name << ", " << age << std::endl;
+}
+```
