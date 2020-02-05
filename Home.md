@@ -1,4 +1,5 @@
 # CPP Notes with Code Samples
+[Memory Introduction](#Memory-Introduction) | [OOP](#OOP) | [Streams and Files](#Streams-and-Files)
 
 ## Memory Introduction
 ### Pointers
@@ -15,6 +16,8 @@
 [Introducing Memory Management](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introducing-Memory-Management)  
 [Dynamic Memory Allocation](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Dynamic-Memory-Allocation)  
 [Dynamic Memory Allocation with Classes](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Dynamic-Memory-Allocation-with-Classes)
+
+[Top](#CPP-Notes-with-Code-Samples)
 
 ## OOP
 ### Splitting Classes
@@ -47,6 +50,8 @@
 [Invoking Virtual Functions](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Invoking-Virtual-Functions)  
 [The Principle of Substitutability](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/The-Principle-of-Substitutability)
 
+[Top](#CPP-Notes-with-Code-Samples)
+
 ## Streams and Files
 ### Stream I/O
 [Introduction to Streams](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Introduction-to-Streams)  
@@ -72,3 +77,5 @@
 [Write Only and Read Only String Streams](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Write-Only-and-Read-Only-String-Streams)  
 [Working with Wide Characters](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Working-with-Wide-Characters)  
 [Additional String Stream Operations](https://github.com/learning-lab-cpp/cpp-handbook-intermediate/wiki/Additional-String-Stream-Operations)
+
+[Top](#CPP-Notes-with-Code-Samples)
