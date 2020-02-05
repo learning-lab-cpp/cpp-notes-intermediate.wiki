@@ -6,23 +6,25 @@ To override a virtual function in a derived class, re-declare the function in th
 
 The following example shows how the Student class can declare that it overrides the display() function from its base class:
 
-    class Student : public Person
-    {
-    private:
-        std::string course;
+```h
+class Student : public Person
+{
+private:
+    std::string course;
 
-    public:
-         virtual void display() const;     // Override function from base class.
-        ...
-    };
+public:
+    virtual void display() const;     // Override function from base class.
+};
+```
 
 In the source file for the derived class, implement the new version of the function for your derived class. If you want to leverage the existing functionality of the base-class version of the function, you can call the function using the syntax BaseClassName::FunctionName(). For example:
 
-    void Student::display() const
-    {
-        // Call base-class version of display(), to display person-related info.
-        Person::display();
-
-        // Now display the student-related info.
-        std::cout << course << std::endl;
-    }
+```cpp
+void Student::display() const
+{
+    // Call base-class version of display(), to display person-related info.
+    Person::display();
+    // Now display the student-related info.
+    std::cout << course << std::endl;
+}
+```
