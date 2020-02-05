@@ -6,65 +6,81 @@ A good example of friend classes is the "handle-body" idiom in C++. This idiom s
 
 The following code listings show how to implement the handle-body idiom in C++ using friend classes.
 
-**Body.h**
+_Body.h_
 
-    class Handle;  // Forward reference of the "handle" class, so the compiler knows about it.
+```h
+class Handle;  // Forward reference of the "handle" class, so the compiler knows about it.
 
-    class Body
-    {
-        friend class Handle;
+class Body
+{
+    friend class Handle;
 
-    private:
-        int someData;
-        ...
-    };
+private:
+    int someData;
+};
+```
 
-**Handle.h**
+_Handle.h_
 
-    #include "Body.h"
+```h
+#pragma once
+#include "Body.h"
 
-    class Handle
-    {
-    private:
-        Body * body;   // The "handle" class typically maintains an internal instance of the "body" class.
+class Handle
+{
+private:
+    Body * body;   // The "handle" class typically maintains an internal instance of the "body" class.
 
-    public:
-        Handle();
-        ~Handle();
+public:
+    Handle();
+    ~Handle();
 
-        void someOperationOnBody();
-        ...
-    };
+    void someOperationOnBody(int);
+};
+```
 
-**Handle.cpp**
+_Handle.cpp_
 
-    #include "Handle.h"
+```cpp
+#include <iostream>
+#include "Handle.h"
 
-    Handle::Handle()
-    {
-        body = new Body;  // Create the underlying "body" object.
-    }
+Handle::Handle() : body{ new Body }  // Create the underlying "body" object.
+{   
+}
 
-    Handle::~Handle()
-    {
-        delete body;      // Delete the underlying "body" object.
-    }
+Handle::~Handle()
+{
+    delete body;      // Delete the underlying "body" object.
+    std::cout << "Destructor of Handle class." << '\n';
+}
 
-    void Handle::someOperationOnBody()
-    {
-        someData = 42;    // Perform operations on the underlying "body" object.
-    }
+void Handle::someOperationOnBody(int data)
+{
+    body -> someData = data;    // Perform operations on the underlying "body" object.
+    std::cout << data << " is written." << '\n';
+}
+```
 
 Client code just works with the "handle" class - the client code has no knowledge of the underlying "body" class. Consider the following example:
 
-**Main.cpp**
+_Main.cpp_
 
-    #include "Handle.h"
+```cpp
 
-    int main()
-    {
-        Handle h;
-        h.someOperationOnBody();
+#include "Handle.h"
 
-        return 0;
-    }
+int main()
+{
+    Handle h;
+    h.someOperationOnBody(10);
+
+    return 0;
+}
+
+// Output:
+// 10 is written.
+// Destructor of Handle class.
+```
+
+[Code](https://github.com/learning-lab-cpp/cpp-notes-intermediate/tree/master/src/FriendClass)
