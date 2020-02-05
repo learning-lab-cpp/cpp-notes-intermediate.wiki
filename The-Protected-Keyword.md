@@ -6,7 +6,7 @@ As an example, let's consider our Person class and some derived class, such as S
 
 Perhaps some pure OOP folks might state at this point that we should make the SetAge() accessor a virtual function and force derived classes to override this function.  For this example, we'll use this scenario to demonstrate protected access.   The code changes for Person and Student are listed below.
 
-**Person.h**
+_Person.h_
 
 ```h
 #pragma once
@@ -37,7 +37,7 @@ public:
 };
 ```
 
-**Person.cpp**
+_Person.cpp_
 
 ```cpp
 #include "Person.h"
@@ -92,7 +92,7 @@ void Person::SayHello()
 }
 ```
 
-**Student.h**
+_Student.h_
 
 ```h
 #pragma once
@@ -100,17 +100,17 @@ void Person::SayHello()
 
 class Student : public Person
 {
-    public:
-        Student();
-        ~Student();
+public:
+    Student();
+    ~Student();
     
-        void setAge(int);
-        int getAge();
-        void SayHello();
+    void setAge(int);
+    int getAge();
+    void SayHello();
 };
 ```
 
-**Student.cpp**
+_Student.cpp_
 
 ```cpp
 #include "Student.h"
@@ -150,3 +150,21 @@ void Student::SayHello()
 Looking at the Person header file, we note that the member variable age is now listed in the section under protected.  You will also notice that the setAge() and getAge() are no longer present in the Person class file.  Again, we could have left them in Person and forced or allowed overridden functions in the derived classes but in this instance, we are just demonstrating the use of protected access.
 
 In the Student class, we note that in the setAge() and getAge() functions, we can now access the age member variable directly.
+
+_main.cpp_
+
+```cpp
+#include <iostream>
+#include "Student.h"
+
+int main()
+{
+    Student s;
+    s.setAge(18);
+    std::cout << s.getAge() << '\n';
+
+    return 0;
+}
+```
+
+[Code](https://github.com/learning-lab-cpp/cpp-notes-intermediate/tree/master/src/ProtectedKeyword)
