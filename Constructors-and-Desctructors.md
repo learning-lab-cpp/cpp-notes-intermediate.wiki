@@ -19,7 +19,8 @@ The second reason is a little more complex and arises when your class contains a
 
 The following code sample demonstrates the use of three different constructors, one default constructor, one that accepts two arguments and one that accepts three arguments.   
 
-Person.h
+_Person.h_
+
 ```cpp
 #pragma once
 #include <string>
@@ -41,7 +42,7 @@ public:
 };
 ```
 
-Person.cpp
+_Person.cpp_
 
 ```cpp
 #include "Person.h"
@@ -82,7 +83,7 @@ The second constructor takes two arguments and uses those to initialize the firs
 
 The final constructor takes three arguments to initialize all three member variables.  When you create a new instance of the Person class, you can choose any of these constructors and the compiler will know which one to use based on the number of arguments you pass in as shown in this code sample.  
 
-main.cpp
+_main.cpp_
 
 ```cpp
 #include <iostream>
