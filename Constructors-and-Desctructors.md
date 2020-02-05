@@ -55,6 +55,10 @@ Person::Person(std::string fName, std::string lName)
     this -> firstName = fName;
     this -> lastName = lName;
 }
+// alternative syntax
+// Person::Person(std::string fName, std::string lName) : firstName{fName}, lastName{lName}
+// {
+// }
     
 Person::Person(std::string fName, std::string lName, int age)
 {
@@ -62,6 +66,11 @@ Person::Person(std::string fName, std::string lName, int age)
     this -> lastName = lName;
     this -> age = age;
 }
+
+// alternative syntax
+// Person::Person(std::string fName, std::string lName, int age) : firstName{fName}, lastName{lName}, age{age}
+// {
+// }
 
 Person::~Person()
 {}
